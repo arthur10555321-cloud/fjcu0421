@@ -1,0 +1,160 @@
+/* 通用設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-width: 0;
+}
+
+/* 頁面背景色 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+}
+
+/* 主內容區 */
+.content {
+    padding: 30px;
+}
+
+/* 主標題 */
+.main-title {
+    text-align: center;
+    font-size: 36px;
+    color: #005f99;
+    margin-bottom: 40px;
+}
+
+/* 特色旅遊產品推薦區塊 */
+.product-section {
+    margin-bottom: 40px;
+}
+
+.product-section h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #005f99;
+    margin-bottom: 20px;
+}
+
+.product-carousel {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px;
+}
+
+.product-card {
+    flex: 0 0 30%;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-size: 22px;
+    color: #333;
+    margin-top: 10px;
+}
+
+.product-card p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Hover 效果 */
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+/* 為什麼選擇我們區塊 */
+.why-us {
+    margin-bottom: 40px;
+}
+
+.why-us h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #005f99;
+    margin-bottom: 20px;
+}
+
+.why-us-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.why-us-card {
+    flex: 0 0 30%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.why-us-card h3 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.why-us-card p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Footer 設定 */
+.footer {
+    background: linear-gradient(90deg, #a6d8ff, #cceeff); /* 淺藍漸層 */
+    text-align: center;
+    padding: 20px;
+    color: #005f99;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.footer p {
+    font-size: 16px;
+}
+
+/* 響應式設計 - 平板 */
+@media (max-width: 768px) {
+    .product-carousel {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .product-card {
+        flex: 0 0 45%;
+    }
+    .why-us-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .why-us-card {
+        flex: 0 0 45%;
+    }
+}
+
+/* 響應式設計 - 手機 */
+@media (max-width: 480px) {
+    .product-card {
+        flex: 0 0 100%;
+    }
+    .why-us-card {
+        flex: 0 0 100%;
+    }
+}
